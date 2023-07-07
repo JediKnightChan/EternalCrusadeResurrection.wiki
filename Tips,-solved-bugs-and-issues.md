@@ -7,3 +7,8 @@
 - [EOS causing game freezing in 1 hour because not updating token (change to bUseEAS=True, NativePlatformService=EOS)](https://forums.unrealengine.com/t/eos-how-to-refresh-access-token-after-i-login-it-only-works-for-2-hours-then-the-game-freezes/1163637/2)
 - [Python API k2_gather_subobject_data_for_blueprint incorrect in 5.0 and working in 5.1](https://forums.unrealengine.com/t/python-trying-to-create-subobject-in-blueprint-getting-not-valid-handles/855866/3)
 - [Dedicated server destroyes projectiles (if they are not always relevant)](https://forums.unrealengine.com/t/dedicated-server-destroys-projectile-how-not-to/1214840/3)
+
+# Tips
+
+- Never remove gameplay effect by handle, always do it by tags (granted / assets)
+- Use Steam Online Subsystem instead of EOS if you want to get out of the box number of player in session and ping to the session host
