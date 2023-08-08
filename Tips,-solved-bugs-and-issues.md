@@ -5,6 +5,7 @@
 - [How to compile OnlineSubsystemEOS for Linux (Copypaste to project Plugins, add changes for Linux support)](https://forums.unrealengine.com/t/how-to-compile-onlinesubsystemeos-for-linux/1204089/2)
 - [Windows Server dedicated server freezes after several minutes of gameplay, when text in console is selected or console is not focused (disable Quickedit mode in cmd)](https://forums.unrealengine.com/t/windows-dedicated-server-freezes-in-several-minutes/1204084)
 - [EOS causing game freezing in 1 hour because not updating token (change to bUseEAS=True, NativePlatformService=EOS)](https://forums.unrealengine.com/t/eos-how-to-refresh-access-token-after-i-login-it-only-works-for-2-hours-then-the-game-freezes/1163637/2)
+- [Replays recoreded by client have missing / invisible / invalid / no actors (check Is Replicated checkbox on actors)](https://forums.unrealengine.com/t/replays-actors-not-visible-not-valid-when-replay-is-recorded-from-client/1254981)
 - [Python API k2_gather_subobject_data_for_blueprint incorrect in 5.0 and working in 5.1](https://forums.unrealengine.com/t/python-trying-to-create-subobject-in-blueprint-getting-not-valid-handles/855866/3)
 - [Dedicated server destroyes projectiles (if they are not always relevant)](https://forums.unrealengine.com/t/dedicated-server-destroys-projectile-how-not-to/1214840/3)
 
