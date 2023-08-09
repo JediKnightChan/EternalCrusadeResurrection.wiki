@@ -1,4 +1,4 @@
-# Most interesting bugs and issues from our development experience
+# Solved bugs and issues from our development experience
 
 - [Root motion replication problems in 5.1 (5.1 Engine problem)](https://forums.unrealengine.com/t/melee-horrible-server-to-non-owning-client-position-replication/1191124/3)
 - [Unusual port forwarding arg in Docker for UE dedicated server (-p 7777:7777/udp)](https://forums.unrealengine.com/t/ue4-dedicated-server-docker-cant-set-up-port-forwarding/1205722/2)
