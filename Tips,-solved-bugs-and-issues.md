@@ -12,5 +12,4 @@
 
 # Tips
 
-- There are problems with removing Gameplay Effects by handle or tags, so for infinite effects limit their stack when possible (eg if we have ability GA_Sprint, which applies infinite GE_Sprint in ActivateAbility and then removes it in EndAbility, you should limit stack of GE_Sprint to 1, aggregation by target)
 - Use Steam Online Subsystem instead of EOS if you want to get out of the box number of player in session and ping to the session host
